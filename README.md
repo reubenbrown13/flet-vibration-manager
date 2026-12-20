@@ -1,0 +1,1 @@
+# flet-vibration-manager
