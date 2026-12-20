@@ -1,0 +1,49 @@
+[project]
+name = "flet-vibration-manager"
+version = "0.1.0"
+description = "Flet service wrapping flutter_vibration_manager for vibration, haptics, and waveforms."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Flet Vibration Manager contributors" },
+]
+keywords = ["flet", "vibration", "haptics", "android", "ios", "flutter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "flet>=1.1.4,<2.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/appifyhaven/flutter_vibration_manager"
+
+[dependency-groups]
+dev = [
+    "flet-cli>=1.1.4",
+    "flet-desktop>=1.1.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["flet_vibration_manager*", "flutter*"]
+
+[tool.setuptools.package-data]
+"flutter.flet_vibration_manager" = [
+    "pubspec.yaml",
+    "lib/*.dart",
+    "lib/**/*.dart",
+]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"

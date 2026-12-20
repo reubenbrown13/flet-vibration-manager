@@ -1,0 +1,35 @@
+[project]
+name = "vibration-demo"
+version = "1.0.0"
+description = "Demo app for flet-vibration-manager."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.1.4,<2.0.0",
+    "flet-vibration-manager",
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=1.1.4",
+    "flet-desktop>=1.1.4",
+]
+
+[tool.flet]
+org = "dev.example"
+product = "Vibration Demo"
+company = "Example"
+copyright = "Copyright (C) 2026 by Example"
+
+[tool.flet.android]
+min_sdk_version = 24
+target_sdk_version = 36
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.dev_packages]
+flet-vibration-manager = "../.."
+
+[tool.uv.sources]
+flet-vibration-manager = { path = "../..", editable = true }
