@@ -1,5 +1,7 @@
 # flet-vibration-manager
 
+** DISCLAIMER - this was written using OpenCode + DeepSeak v4.1 Flash LLM **
+
 A Flet library that bundles the Flutter plugin
 [`flutter_vibration_manager`](https://pub.dev/packages/flutter_vibration_manager)
 (`1.0.0`) and exposes it as a Flet `Service` called `VibrationManager`.
